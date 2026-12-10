@@ -1,0 +1,16 @@
+{
+  "name": "rk-raja-gc-lock",
+  "version": "3.0.0",
+  "description": "RK RAJA ULTRA FAST GC LOCK BOT",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "@dongdev/fca-unofficial": "^4.0.3"
+  }
+}
