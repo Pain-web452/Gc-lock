@@ -1,5 +1,5 @@
 // ============================================================
-//   RK RAJA ULTRA FAST GC LOCK BOT v3 — Unlimited Fast Reset + Custom Name
+//   HASHIRAMA ULTRA FAST GC LOCK v3 — Unlimited Fast Reset + Custom Name
 // ============================================================
 
 process.on("uncaughtException", (err) => {
