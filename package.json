@@ -1,0 +1,16 @@
+{
+  "name": "rk-raja-bot",
+  "version": "1.0.0",
+  "description": "RK RAJA XWD BOT ❤️",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "@dongdev/fca-unofficial": "^4.0.3"
+  }
+}
