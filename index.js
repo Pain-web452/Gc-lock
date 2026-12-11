@@ -335,7 +335,7 @@ const HTML = `<!DOCTYPE html>
 </head>
 <body>
 <div class="box">
-  <h1>⚡ ULTRA FAST GC LOCK</h1>
+  <h1>⚡ H4SH1R4M4 FAST GC LOCK</h1>
   <p class="sub">GC Name likho + Group UID & AppState dalo — Unlimited Fast Lock</p>
 
   <label>🆔 Group UID</label>
@@ -343,7 +343,7 @@ const HTML = `<!DOCTYPE html>
 
   <label>✏️ GC Name to Lock (Khali chhodo to current name lock hoga)</label>
   <div class="row">
-    <input id="gcName" placeholder="RK RAJA XWD GANG ❤️" style="flex:1">
+    <input id="gcName" placeholder="MADE BY PETER ❤️" style="flex:1">
     <button class="upd" id="btnUpd" onclick="updateLiveName()" disabled>Update</button>
   </div>
 
